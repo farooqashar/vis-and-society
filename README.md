@@ -13,7 +13,7 @@ Assignment reports for MIT's Data Visualization and Society class. Each assignme
 The reports load images by relative path, so keep them in the same folder. Open an HTML file directly in a browser, or serve the folder:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 # then open http://localhost:8000/A2_report.html
 ```
 
